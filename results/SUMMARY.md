@@ -1,6 +1,6 @@
 # Reported simulation results
 
-The values below are transcribed from the submitted IEEE GCON 2026 manuscript. They are not a fresh execution of the MATLAB or Simulink files.
+The values below are transcribed from the [published paper](https://ieeexplore.ieee.org/document/11648892). They are not a fresh execution of the MATLAB or Simulink files.
 
 | Scenario | Reference | RMSE | Settling / peak error | Control range |
 | --- | --- | ---: | --- | --- |

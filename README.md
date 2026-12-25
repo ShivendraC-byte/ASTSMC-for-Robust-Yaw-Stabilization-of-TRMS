@@ -11,7 +11,7 @@ The project studies yaw tracking with step and sinusoidal references. The contro
 | 0.5 rad step | 0.046144 rad (2.6438 deg) | 6.237 s settling time; no overshoot reported |
 | 1 rad, 0.05 Hz sine | 0.155135 rad (8.8886 deg) | 13.81 deg peak error; control range -0.460 to 2.420 V |
 
-These values are taken from the submitted paper. The figures below are the supplied MATLAB result plots.
+These values are taken from the published paper. The figures below are the supplied MATLAB result plots.
 
 ### Step tracking
 
@@ -48,7 +48,7 @@ The gain update, sliding surface, plant parameters, and actuator limits are defi
 ## Paper
 
 **Adaptive Super Twisting Sliding Mode Control for Robust Yaw Stabilization of Twin Rotor MIMO System**  
-See [publication record](docs/publication.md).
+Published version: [IEEE Xplore](https://ieeexplore.ieee.org/document/11648892). See the [publication record](docs/publication.md).
 
 ## Scope and status
 
