@@ -45,13 +45,13 @@ The yaw-only reduced plant uses yaw angle, yaw angular velocity, and tail motor 
 
 For the mathematical model, sliding surface, adaptive law, and Lyapunov argument, see the [theory and stability notes](docs/theory.md). The [model notes](docs/model-notes.md) describe the scope and assumptions.
 
-For a reference yaw trajectory \(r(t)\), define \(e_1=\rho-r\), \(e_2=\dot\rho-\dot r\), and
+For a reference yaw trajectory $r(t)$, define $e_1=\rho-r$, $e_2=\dot\rho-\dot r$, and
 
-\[
+$$
 s=N_{h1}e_1+N_{h2}e_2+N_{h2}\tau_2,\qquad N_{h1}=9,\;N_{h2}=6.
-\]
+$$
 
-The controller uses an adaptive super-twisting term to drive \(s\) toward zero. Under the matched-uncertainty assumptions, its Lyapunov analysis gives finite-time convergence when the robust gain dominates the disturbance bound; with gain projection and boundary-layer regularization, the implementation targets a small neighborhood of zero.
+The controller uses an adaptive super-twisting term to drive $s$ toward zero. Under the matched-uncertainty assumptions, its Lyapunov analysis gives finite-time convergence when the robust gain dominates the disturbance bound; with gain projection and boundary-layer regularization, the implementation targets a small neighborhood of zero.
 
 ## Paper
 
