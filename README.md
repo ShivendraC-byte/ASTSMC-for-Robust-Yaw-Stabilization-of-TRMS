@@ -15,11 +15,15 @@ These values are taken from the published paper. The figures below are the suppl
 
 ### Step tracking
 
-![Yaw tracking for a 0.5 rad step reference](figures/step/yaw-tracking-step.png)
+<p align="center">
+  <img src="figures/step/yaw-tracking-step.png" width="760" alt="Yaw tracking for a 0.5 rad step reference">
+</p>
 
 ### Sinusoidal tracking
 
-![Yaw tracking for a 1 rad, 0.05 Hz sinusoidal reference](figures/sine/yaw-tracking-sine.png)
+<p align="center">
+  <img src="figures/sine/yaw-tracking-sine.png" width="760" alt="Yaw tracking for a 1 rad, 0.05 Hz sinusoidal reference">
+</p>
 
 ## Repository layout
 
