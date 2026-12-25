@@ -62,33 +62,33 @@ $$
 Use the boundary-layer saturation
 
 $$
-\operatorname{sat}(x)=
+\mathrm{sat}(x)=
 \begin{cases}
 x,& |x|\leq 1,\\
-\operatorname{sgn}(x),& |x|>1.
+\mathrm{sgn}(x),& |x|>1.
 \end{cases}
 $$
 
 The super-twisting contribution is
 
 $$
-v_{ST}=\beta_1(t)|s|^{1/2}\operatorname{sgn}(s)
-       +\beta_2(t)\operatorname{sgn}(s).
+v_{ST}=\beta_1(t)|s|^{1/2}\mathrm{sgn}(s)
+       +\beta_2(t)\mathrm{sgn}(s).
 $$
 
 The paper's nominal control law is
 
 $$
-u=-\frac{a_s(t)+\rho_1s+\rho_2\operatorname{sat}(s/\phi)+v_{ST}}{B_s},
+u=-\frac{a_s(t)+\rho_1s+\rho_2\mathrm{sat}(s/\phi)+v_{ST}}{B_s},
 \qquad \rho_1,\rho_2>0,\quad \phi>0.
 $$
 
 With the matched model, the corresponding closed-loop sliding dynamics are
 
 $$
-\dot{s}=-\rho_1s-\rho_2\operatorname{sat}(s/\phi)
--\beta_1|s|^{1/2}\operatorname{sgn}(s)
--\beta_2\operatorname{sgn}(s)+\Delta(t).
+\dot{s}=-\rho_1s-\rho_2\mathrm{sat}(s/\phi)
+-\beta_1|s|^{1/2}\mathrm{sgn}(s)
+-\beta_2\mathrm{sgn}(s)+\Delta(t).
 $$
 
 The adaptive gains follow
@@ -114,12 +114,12 @@ Using $|\Delta|\leq\delta_{\max}$ gives
 
 $$
 \dot V\leq-\rho_1s^2
--\rho_2s\operatorname{sat}(s/\phi)
+-\rho_2s\mathrm{sat}(s/\phi)
 -\beta_1|s|^{3/2}
 -(\beta_2-\delta_{\max})|s|.
 $$
 
-Since $s\operatorname{sat}(s/\phi)\geq0$, those reaching-law terms are non-positive. If $\beta_1>0$ and $\beta_2>\delta_{\max}$, then for $s\ne0$, $\dot V<0$. In particular,
+Since $s\mathrm{sat}(s/\phi)\geq0$, those reaching-law terms are non-positive. If $\beta_1>0$ and $\beta_2>\delta_{\max}$, then for $s\ne0$, $\dot V<0$. In particular,
 
 $$
 \dot V\leq-\beta_1|s|^{3/2}
