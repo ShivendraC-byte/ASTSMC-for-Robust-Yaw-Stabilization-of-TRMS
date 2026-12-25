@@ -1,0 +1,13 @@
+# MATLAB and Simulink generated files
+slprj/
+**/slprj/
+*.asv
+*.autosave
+*.slxc
+*.m~
+*.mat
+
+# Editor and operating-system noise
+.DS_Store
+Thumbs.db
+desktop.ini
