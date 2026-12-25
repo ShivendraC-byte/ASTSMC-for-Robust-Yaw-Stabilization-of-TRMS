@@ -48,14 +48,8 @@ The gain update, sliding surface, plant parameters, and actuator limits are defi
 ## Paper
 
 **Adaptive Super Twisting Sliding Mode Control for Robust Yaw Stabilization of Twin Rotor MIMO System**  
-Shivendra Chaurasia, Gaurav Kumar Rai, and Deepak Kumar  
-Department of Electrical Engineering, MNNIT Allahabad, Prayagraj, India  
-IEEE GCON 2026 submission.
-
-The submitted manuscript PDF is intentionally not included here. Publication details such as the final proceedings citation and DOI can be added when available. See [publication record](docs/publication.md).
+See [publication record](docs/publication.md).
 
 ## Scope and status
 
-The reported results are simulations described in the paper. The thesis also contains a separate chapter about real-time implementation; hardware data and a complete hardware project are not included in this repository snapshot.
-
-No reuse license has been added. Please confirm ownership and publication permissions before making the repository public or redistributing manuscript material.
+The reported results are simulations described in the paper.
