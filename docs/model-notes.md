@@ -22,4 +22,4 @@ The scripts form a sliding variable from yaw position error, yaw-rate error, and
 - Sine reference: 1 rad amplitude at 0.05 Hz
 - Integration: forward Euler updates in the MATLAB scripts
 
-The submitted paper describes a nonlinear yaw subsystem and a Lyapunov-based stability argument. For exact equation definitions and the full controller derivation, consult the paper through its authorized publication source.
+This describes a nonlinear yaw subsystem and a Lyapunov-based stability argument.
